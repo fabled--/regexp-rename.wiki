@@ -18,7 +18,7 @@
 
 設定（正規表現ライブラリ、グループ、ステップ等）は、OS 標準のアプリ設定ディレクトリ配下に `settings.json` として保存されます。
 
-- **Windows 例**: `%APPDATA%\\com.regexp-rename.tool\\settings.json`
+- **Windows 例**: `%APPDATA%\com.regexp-rename.tool\settings.json`
 
 ## ウィンドウ状態の保存
 
